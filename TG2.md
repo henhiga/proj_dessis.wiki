@@ -7,6 +7,7 @@ Fluxo principal
 
 
 Fluxo Alternativo 1: "Primeira Consulta"
+
 ![image](https://github.com/henhiga/proj_dessis/assets/113943665/c7926bf5-d345-41ad-8764-afb84fc6022a)
 
 Fluxo Alternativo 2: "Retorno"
